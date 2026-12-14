@@ -1,1 +1,1 @@
-This project is collections of LLM applications
+This project is a collection of LLM applications.
