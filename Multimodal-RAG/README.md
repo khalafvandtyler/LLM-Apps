@@ -24,7 +24,7 @@ FastAPI for the RAG retrieval endpoint.
 
 ## Instructions to run the project:
 
-python -m venv .venv
+python3 -m venv .venv
 
 ### Linux / macOS:
 source .venv/bin/activate
