@@ -1,0 +1,9 @@
+{
+  "domain": "python.org",
+  "page_count": 100,
+  "object_count": 10418,
+  "relationship_count": 19944,
+  "chunk_count": 9544,
+  "embedding_dimension": 384,
+  "version": 1
+}
