@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 rag_data/
 .pytest_cache/
+.idea
