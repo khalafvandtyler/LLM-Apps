@@ -1,56 +1,66 @@
-# LiteLLM for OpenAI-compatible vision model integration.
+# This project turns any website to a RAG pipeline
 
-# Ollama + Qwen2.5-VL for local image and diagram descriptions.
+The objective is to let an LLM answer questions using information extracted from websites while preserving the relationships between text, images, tables, diagrams, and other content
 
-# Trafilatura + BeautifulSoup for website content extraction.
+This is a multimodal, structure-aware RAG ingestion pipeline, rather than a traditional website crawler.
 
-# Playwright for optional JavaScript-rendered websites.
+The project uses following technologies:
 
-# Sentence Transformers for text embeddings.
+LiteLLM for OpenAI-compatible vision model integration.
 
-# NumPy for local vector similarity search.
+Ollama + Qwen2.5-VL for local image and diagram descriptions.
 
-# JSONL + local files for persistence.
+Trafilatura + BeautifulSoup for website content extraction.
 
-# FastAPI for the RAG retrieval endpoint.
+Playwright for optional JavaScript-rendered websites.
+
+Sentence Transformers for text embeddings.
+
+NumPy for local vector similarity search.
+
+JSONL + local files for persistence.
+
+FastAPI for the RAG retrieval endpoint.
+
+## Instructions to run the project:
 
 python -m venv .venv
 
-# Linux / macOS
+### Linux / macOS:
 source .venv/bin/activate
 
-# Windows
-# .venv\Scripts\activate
+### Windows:
+.venv\Scripts\activate
 
 pip install -r requirements.txt
 
 playwright install chromium
 
-# Install Ollama and download the vision model:
+### Install Ollama and download the vision model:
 
 ollama pull qwen2.5vl:7b
 
-# Start the Ollama service:
+### Start the Ollama service:
 
 ollama serve
 
 python3 main.py ingest --domain python.org
 
-# Query the indexed content
+### Query the indexed content
 
 python3 main.py query \
     --domain python.org \
     --text "Explain the Python architecture" \
     --top-k 5
 
-# Start the API
+### Start the API
 python3 main.py serve
 
-# FastAPI interactive documentation
+### FastAPI interactive documentation
 
-http://localhost:8000/docs?utm_source=chatgpt.com
+http://localhost:8000/docs
 
-# Example API request:
+### Example API request:
 {
   "domain": "python.org",
   "query": "What do the diagrams explain?",
