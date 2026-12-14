@@ -4,3 +4,4 @@ __pycache__/
 rag_data/
 .pytest_cache/
 .idea
+.DS_Store
