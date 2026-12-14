@@ -1,0 +1,135 @@
+
+{
+  "customers": [
+    {
+      "client_number": "C10001",
+      "company_name": "ABC Technologies Ltd",
+      "contact_name": "John Smith",
+      "email": "john.smith@example.com",
+      "phone": "+1-604-555-0101",
+      "address": "Vancouver, BC, Canada",
+      "industry": "Technology",
+      "account_status": "Active",
+      "credit_limit": 50000,
+      "outstanding_balance": 12500,
+      "notes": "Enterprise software customer. Interested in expanding cloud services."
+    },
+    {
+      "client_number": "C10002",
+      "company_name": "Global Trading Inc",
+      "contact_name": "Sarah Johnson",
+      "email": "sarah.johnson@example.com",
+      "phone": "+1-604-555-0102",
+      "address": "Burnaby, BC, Canada",
+      "industry": "Wholesale",
+      "account_status": "Active",
+      "credit_limit": 75000,
+      "outstanding_balance": 23000,
+      "notes": "Long-term customer. Purchases office equipment regularly."
+    },
+    {
+      "client_number": "C10003",
+      "company_name": "Pacific Construction",
+      "contact_name": "Michael Brown",
+      "email": "michael.brown@example.com",
+      "phone": "+1-604-555-0103",
+      "address": "Richmond, BC, Canada",
+      "industry": "Construction",
+      "account_status": "On Hold",
+      "credit_limit": 100000,
+      "outstanding_balance": 95000,
+      "notes": "Account temporarily on hold pending payment review."
+    },
+    {
+      "client_number": "C10004",
+      "company_name": "North Star Logistics",
+      "contact_name": "Emily Davis",
+      "email": "emily.davis@example.com",
+      "phone": "+1-604-555-0104",
+      "address": "Surrey, BC, Canada",
+      "industry": "Transportation",
+      "account_status": "Active",
+      "credit_limit": 60000,
+      "outstanding_balance": 8000,
+      "notes": "Growing logistics business. Interested in new service contracts."
+    },
+    {
+      "client_number": "C10005",
+      "company_name": "Maple Financial Group",
+      "contact_name": "David Wilson",
+      "email": "david.wilson@example.com",
+      "phone": "+1-604-555-0105",
+      "address": "Vancouver, BC, Canada",
+      "industry": "Finance",
+      "account_status": "Active",
+      "credit_limit": 150000,
+      "outstanding_balance": 45000,
+      "notes": "Premium customer. Requires monthly account reporting."
+    },
+    {
+      "client_number": "C10006",
+      "company_name": "Green Earth Supplies",
+      "contact_name": "Lisa Anderson",
+      "email": "lisa.anderson@example.com",
+      "phone": "+1-604-555-0106",
+      "address": "Coquitlam, BC, Canada",
+      "industry": "Retail",
+      "account_status": "Inactive",
+      "credit_limit": 30000,
+      "outstanding_balance": 0,
+      "notes": "Account inactive since last year."
+    },
+    {
+      "client_number": "C10007",
+      "company_name": "Digital Wave Solutions",
+      "contact_name": "Robert Taylor",
+      "email": "robert.taylor@example.com",
+      "phone": "+1-604-555-0107",
+      "address": "Victoria, BC, Canada",
+      "industry": "Technology",
+      "account_status": "Active",
+      "credit_limit": 85000,
+      "outstanding_balance": 12000,
+      "notes": "Technology consulting customer. Interested in AI solutions."
+    },
+    {
+      "client_number": "C10008",
+      "company_name": "Metro Healthcare Services",
+      "contact_name": "Jennifer White",
+      "email": "jennifer.white@example.com",
+      "phone": "+1-604-555-0108",
+      "address": "Kelowna, BC, Canada",
+      "industry": "Healthcare",
+      "account_status": "Active",
+      "credit_limit": 120000,
+      "outstanding_balance": 34000,
+      "notes": "Healthcare provider. Requires priority customer support."
+    },
+    {
+      "client_number": "C10009",
+      "company_name": "Blue Ocean Imports",
+      "contact_name": "Christopher Martin",
+      "email": "christopher.martin@example.com",
+      "phone": "+1-604-555-0109",
+      "address": "Nanaimo, BC, Canada",
+      "industry": "Import and Export",
+      "account_status": "Suspended",
+      "credit_limit": 40000,
+      "outstanding_balance": 40000,
+      "notes": "Account suspended pending outstanding payment resolution."
+    },
+    {
+      "client_number": "C10010",
+      "company_name": "Summit Manufacturing",
+      "contact_name": "Amanda Clark",
+      "email": "amanda.clark@example.com",
+      "phone": "+1-604-555-0110",
+      "address": "Abbotsford, BC, Canada",
+      "industry": "Manufacturing",
+      "account_status": "Active",
+      "credit_limit": 90000,
+      "outstanding_balance": 17500,
+      "notes": "Manufacturing customer. Regular quarterly orders."
+    }
+  ]
+}
