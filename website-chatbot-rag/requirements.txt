@@ -1,0 +1,8 @@
+streamlit>=1.40
+requests>=2.32
+beautifulsoup4>=4.12
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+numpy>=1.26
+pypdf>=5.0
+python-dotenv>=1.0

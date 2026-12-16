@@ -14,7 +14,7 @@ source .venv/bin/activate
 
 pip install -r requirements.txt
 
-### Install Ollama and download the vision model:
+### Install Ollama and download the following model:
 
 ollama pull qwen2.5:3b
 
