@@ -4,4 +4,6 @@
 
 2. Customer search assistant using MCP [customer-ai-mcp](https://github.com/khalafvandtyler/LLM-Apps/tree/main/customer-ai-mcp)
 
+3. AI chatbot for any website (Website AI assistant) [website-chatbot-rag](https://github.com/khalafvandtyler/LLM-Apps/tree/main/website-chatbot-rag)
+
 
