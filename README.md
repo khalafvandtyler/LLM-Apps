@@ -6,4 +6,4 @@
 
 3. AI chatbot for any website (Website AI assistant) [website-chatbot-rag](https://github.com/khalafvandtyler/LLM-Apps/tree/main/website-chatbot-rag)
 
-
+4. Sentiment Classifier with LoRA (Low-Rank Adaptation) [qwen-lora-sentiment](https://github.com/khalafvandtyler/LLM-Apps/tree/main/qwen-lora-sentiment)
