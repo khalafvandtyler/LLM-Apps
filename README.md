@@ -12,3 +12,4 @@
 
 6. Customer agent using LangChain [langchain-customer-agent](https://github.com/khalafvandtyler/LLM-Apps/tree/main/langchain-customer-agent)
 
+7. Customer intelligence multi-agent system using LangGraph and LangChain [customer-multi-agent](https://github.com/khalafvandtyler/LLM-Apps/tree/main/customer-multi-agent)
