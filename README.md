@@ -8,4 +8,4 @@
 
 4. Sentiment Classifier with LoRA (Low-Rank Adaptation) [qwen-lora-sentiment](https://github.com/khalafvandtyler/LLM-Apps/tree/main/qwen-lora-sentiment)
 
-5. Customer Intelligence GraphRAG [customer-intelligence-graphrag](https://github.com/khalafvandtyler/LLM-Apps/tree/main/customer-intelligence-graphrag)
+5. Customer Intelligence Application using GraphRAG [customer-intelligence-graphrag](https://github.com/khalafvandtyler/LLM-Apps/tree/main/customer-intelligence-graphrag)

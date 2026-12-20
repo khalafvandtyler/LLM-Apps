@@ -1,4 +1,4 @@
-# Customer Intelligence GraphRAG
+# Customer Intelligence Application using GraphRAG
 
 An open-source, AI-powered customer analytics application that uses **GraphRAG (Graph Retrieval-Augmented Generation)** to understand customer behavior, purchasing patterns, order history, payment activity, product interests, and customer relationships.
 
