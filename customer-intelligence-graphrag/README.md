@@ -123,8 +123,7 @@ Install the following before running the application:
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd customer-graphrag
+git clone <REPOSITORY_URL>
 ```
 
 ### 2. Create a virtual environment
