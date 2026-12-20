@@ -1,0 +1,32 @@
+[
+  {
+    "id": "C001",
+    "name": "Alex Chen",
+    "city": "Vancouver",
+    "customer_type": "individual"
+  },
+  {
+    "id": "C002",
+    "name": "Jordan Singh",
+    "city": "Toronto",
+    "customer_type": "individual"
+  },
+  {
+    "id": "C003",
+    "name": "Taylor Martin",
+    "city": "Calgary",
+    "customer_type": "small_business"
+  },
+  {
+    "id": "C004",
+    "name": "Morgan Brown",
+    "city": "Montreal",
+    "customer_type": "individual"
+  },
+  {
+    "id": "C005",
+    "name": "Casey Wilson",
+    "city": "Ottawa",
+    "customer_type": "individual"
+  }
+]

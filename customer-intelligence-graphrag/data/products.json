@@ -1,0 +1,37 @@
+[
+  {
+    "id": "P001",
+    "name": "Organic Laundry Detergent",
+    "category": "Cleaning",
+    "description": "Plant-based detergent with biodegradable ingredients.",
+    "price": 18.5
+  },
+  {
+    "id": "P002",
+    "name": "Reusable Water Bottle",
+    "category": "Lifestyle",
+    "description": "Insulated reusable stainless steel bottle.",
+    "price": 24
+  },
+  {
+    "id": "P003",
+    "name": "Bamboo Paper Towels",
+    "category": "Household",
+    "description": "Washable bamboo cloth towels.",
+    "price": 16
+  },
+  {
+    "id": "P004",
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "description": "Wireless over-ear headphones.",
+    "price": 89
+  },
+  {
+    "id": "P005",
+    "name": "Yoga Mat",
+    "category": "Fitness",
+    "description": "Non-slip exercise mat.",
+    "price": 35
+  }
+]

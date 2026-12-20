@@ -1,0 +1,37 @@
+[
+  {
+    "id": "PAY001",
+    "order_id": "O001",
+    "amount": 42.5,
+    "status": "SUCCESS",
+    "method": "card"
+  },
+  {
+    "id": "PAY002",
+    "order_id": "O002",
+    "amount": 40,
+    "status": "SUCCESS",
+    "method": "wallet"
+  },
+  {
+    "id": "PAY003",
+    "order_id": "O003",
+    "amount": 89,
+    "status": "SUCCESS",
+    "method": "card"
+  },
+  {
+    "id": "PAY004",
+    "order_id": "O004",
+    "amount": 0,
+    "status": "VOID",
+    "method": "card"
+  },
+  {
+    "id": "PAY005",
+    "order_id": "O005",
+    "amount": 58.5,
+    "status": "SUCCESS",
+    "method": "bank_transfer"
+  }
+]

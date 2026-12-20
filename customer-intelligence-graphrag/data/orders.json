@@ -1,0 +1,37 @@
+[
+  {
+    "id": "O001",
+    "customer_id": "C001",
+    "total": 42.5,
+    "status": "COMPLETED",
+    "created_at": "2025-11-01"
+  },
+  {
+    "id": "O002",
+    "customer_id": "C001",
+    "total": 40,
+    "status": "COMPLETED",
+    "created_at": "2025-11-15"
+  },
+  {
+    "id": "O003",
+    "customer_id": "C002",
+    "total": 89,
+    "status": "COMPLETED",
+    "created_at": "2025-11-18"
+  },
+  {
+    "id": "O004",
+    "customer_id": "C003",
+    "total": 35,
+    "status": "CANCELLED",
+    "created_at": "2025-11-20"
+  },
+  {
+    "id": "O005",
+    "customer_id": "C004",
+    "total": 58.5,
+    "status": "COMPLETED",
+    "created_at": "2025-11-22"
+  }
+]

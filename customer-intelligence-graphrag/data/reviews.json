@@ -1,0 +1,23 @@
+[
+  {
+    "id": "R001",
+    "customer_id": "C001",
+    "product_id": "P001",
+    "rating": 5,
+    "comment": "Excellent environmentally friendly product."
+  },
+  {
+    "id": "R002",
+    "customer_id": "C002",
+    "product_id": "P004",
+    "rating": 4,
+    "comment": "Good sound quality."
+  },
+  {
+    "id": "R003",
+    "customer_id": "C004",
+    "product_id": "P001",
+    "rating": 5,
+    "comment": "Works very well."
+  }
+]

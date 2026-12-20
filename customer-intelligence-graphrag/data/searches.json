@@ -1,0 +1,32 @@
+[
+  {
+    "id": "S001",
+    "customer_id": "C001",
+    "query": "eco friendly cleaning products"
+  },
+  {
+    "id": "S002",
+    "customer_id": "C001",
+    "query": "reusable household products"
+  },
+  {
+    "id": "S003",
+    "customer_id": "C002",
+    "query": "wireless headphones"
+  },
+  {
+    "id": "S004",
+    "customer_id": "C003",
+    "query": "fitness equipment"
+  },
+  {
+    "id": "S005",
+    "customer_id": "C004",
+    "query": "natural laundry detergent"
+  },
+  {
+    "id": "S006",
+    "customer_id": "C005",
+    "query": "reusable water bottles"
+  }
+]
