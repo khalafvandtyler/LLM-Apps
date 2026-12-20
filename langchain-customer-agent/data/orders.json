@@ -1,0 +1,856 @@
+[
+  {
+    "order_id": 50011,
+    "customer_id": 1001,
+    "order_date": "2026-02-04",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 232.81,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50012,
+    "customer_id": 1001,
+    "order_date": "2026-03-05",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 114.38,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50013,
+    "customer_id": 1001,
+    "order_date": "2026-04-06",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 264.35,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50021,
+    "customer_id": 1002,
+    "order_date": "2026-03-06",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 162.12,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50022,
+    "customer_id": 1002,
+    "order_date": "2026-04-07",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 96.06,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50023,
+    "customer_id": 1002,
+    "order_date": "2026-05-08",
+    "items": [
+      {
+        "product": "Water Bottle",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 89.62,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50024,
+    "customer_id": 1002,
+    "order_date": "2026-06-09",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 170.99,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50031,
+    "customer_id": 1003,
+    "order_date": "2026-04-08",
+    "items": [
+      {
+        "product": "Backpack",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 271.61,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50032,
+    "customer_id": 1003,
+    "order_date": "2026-05-09",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 162.35,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50041,
+    "customer_id": 1004,
+    "order_date": "2026-05-10",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 94.98,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50042,
+    "customer_id": 1004,
+    "order_date": "2026-06-11",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 55.14,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50043,
+    "customer_id": 1004,
+    "order_date": "2026-07-12",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 300.44,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50051,
+    "customer_id": 1005,
+    "order_date": "2026-06-12",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 262.16,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50052,
+    "customer_id": 1005,
+    "order_date": "2026-07-13",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 50.61,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50053,
+    "customer_id": 1005,
+    "order_date": "2026-08-14",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 226.02,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50054,
+    "customer_id": 1005,
+    "order_date": "2026-09-15",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 87.49,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50061,
+    "customer_id": 1006,
+    "order_date": "2026-07-14",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 239.91,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50062,
+    "customer_id": 1006,
+    "order_date": "2026-08-15",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 302.98,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50071,
+    "customer_id": 1007,
+    "order_date": "2026-08-16",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 115.34,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50072,
+    "customer_id": 1007,
+    "order_date": "2026-09-17",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 145.31,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50073,
+    "customer_id": 1007,
+    "order_date": "2026-10-18",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 111.77,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50081,
+    "customer_id": 1008,
+    "order_date": "2026-09-18",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 231.37,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50082,
+    "customer_id": 1008,
+    "order_date": "2026-10-19",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 175.23,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50083,
+    "customer_id": 1008,
+    "order_date": "2026-11-20",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 248.65,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50084,
+    "customer_id": 1008,
+    "order_date": "2026-12-21",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 130.39,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50091,
+    "customer_id": 1009,
+    "order_date": "2026-10-20",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 292.09,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50092,
+    "customer_id": 1009,
+    "order_date": "2026-11-21",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 112.02,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50101,
+    "customer_id": 1010,
+    "order_date": "2026-11-22",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 309.82,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50102,
+    "customer_id": 1010,
+    "order_date": "2026-12-23",
+    "items": [
+      {
+        "product": "Water Bottle",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 238.02,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50103,
+    "customer_id": 1010,
+    "order_date": "2026-01-24",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 174.13,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50111,
+    "customer_id": 1011,
+    "order_date": "2026-12-24",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 105.15,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50112,
+    "customer_id": 1011,
+    "order_date": "2026-01-25",
+    "items": [
+      {
+        "product": "Water Bottle",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 214.99,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50113,
+    "customer_id": 1011,
+    "order_date": "2026-02-26",
+    "items": [
+      {
+        "product": "Backpack",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 96.28,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50114,
+    "customer_id": 1011,
+    "order_date": "2026-03-27",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 185.39,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50121,
+    "customer_id": 1012,
+    "order_date": "2026-01-26",
+    "items": [
+      {
+        "product": "Backpack",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 74.67,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50122,
+    "customer_id": 1012,
+    "order_date": "2026-02-27",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 162.2,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50131,
+    "customer_id": 1013,
+    "order_date": "2026-02-01",
+    "items": [
+      {
+        "product": "Yoga Mat",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 149.03,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50132,
+    "customer_id": 1013,
+    "order_date": "2026-03-02",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 106.71,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50133,
+    "customer_id": 1013,
+    "order_date": "2026-04-03",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 259.23,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50141,
+    "customer_id": 1014,
+    "order_date": "2026-03-03",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 135.56,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50142,
+    "customer_id": 1014,
+    "order_date": "2026-04-04",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 76.4,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50143,
+    "customer_id": 1014,
+    "order_date": "2026-05-05",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 309.65,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50144,
+    "customer_id": 1014,
+    "order_date": "2026-06-06",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 272.64,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50151,
+    "customer_id": 1015,
+    "order_date": "2026-04-05",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 121.99,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50152,
+    "customer_id": 1015,
+    "order_date": "2026-05-06",
+    "items": [
+      {
+        "product": "Backpack",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 146.52,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50161,
+    "customer_id": 1016,
+    "order_date": "2026-05-07",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 334.89,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50162,
+    "customer_id": 1016,
+    "order_date": "2026-06-08",
+    "items": [
+      {
+        "product": "Winter Jacket",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 130.35,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50163,
+    "customer_id": 1016,
+    "order_date": "2026-07-09",
+    "items": [
+      {
+        "product": "Coffee Maker",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 326.96,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50171,
+    "customer_id": 1017,
+    "order_date": "2026-06-09",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 43.83,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50172,
+    "customer_id": 1017,
+    "order_date": "2026-07-10",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 262.87,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50173,
+    "customer_id": 1017,
+    "order_date": "2026-08-11",
+    "items": [
+      {
+        "product": "Backpack",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 273.9,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50174,
+    "customer_id": 1017,
+    "order_date": "2026-09-12",
+    "items": [
+      {
+        "product": "Backpack",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 179.47,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50181,
+    "customer_id": 1018,
+    "order_date": "2026-07-11",
+    "items": [
+      {
+        "product": "Water Bottle",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 196.49,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50182,
+    "customer_id": 1018,
+    "order_date": "2026-08-12",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 326.9,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50191,
+    "customer_id": 1019,
+    "order_date": "2026-08-13",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 126.31,
+    "currency": "CAD",
+    "status": "completed"
+  },
+  {
+    "order_id": 50192,
+    "customer_id": 1019,
+    "order_date": "2026-09-14",
+    "items": [
+      {
+        "product": "Yoga Mat",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 317.37,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50193,
+    "customer_id": 1019,
+    "order_date": "2026-10-15",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 2
+      }
+    ],
+    "total_amount": 105.57,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50201,
+    "customer_id": 1020,
+    "order_date": "2026-09-15",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 31.84,
+    "currency": "CAD",
+    "status": "processing"
+  },
+  {
+    "order_id": 50202,
+    "customer_id": 1020,
+    "order_date": "2026-10-16",
+    "items": [
+      {
+        "product": "Running Shoes",
+        "quantity": 3
+      }
+    ],
+    "total_amount": 96.57,
+    "currency": "CAD",
+    "status": "shipped"
+  },
+  {
+    "order_id": 50203,
+    "customer_id": 1020,
+    "order_date": "2026-11-17",
+    "items": [
+      {
+        "product": "Wireless Headphones",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 230.11,
+    "currency": "CAD",
+    "status": "cancelled"
+  },
+  {
+    "order_id": 50204,
+    "customer_id": 1020,
+    "order_date": "2026-12-18",
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "quantity": 1
+      }
+    ],
+    "total_amount": 319.26,
+    "currency": "CAD",
+    "status": "completed"
+  }
+]

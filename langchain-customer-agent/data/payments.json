@@ -1,0 +1,612 @@
+[
+  {
+    "payment_id": 80011,
+    "order_id": 50011,
+    "customer_id": 1001,
+    "payment_date": "2026-02-05",
+    "amount": 232.81,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80012,
+    "order_id": 50012,
+    "customer_id": 1001,
+    "payment_date": "2026-03-06",
+    "amount": 114.38,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80013,
+    "order_id": 50013,
+    "customer_id": 1001,
+    "payment_date": "2026-04-07",
+    "amount": 264.35,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80021,
+    "order_id": 50021,
+    "customer_id": 1002,
+    "payment_date": "2026-03-07",
+    "amount": 162.12,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80022,
+    "order_id": 50022,
+    "customer_id": 1002,
+    "payment_date": "2026-04-08",
+    "amount": 96.06,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80023,
+    "order_id": 50023,
+    "customer_id": 1002,
+    "payment_date": "2026-05-09",
+    "amount": 89.62,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80024,
+    "order_id": 50024,
+    "customer_id": 1002,
+    "payment_date": "2026-06-10",
+    "amount": 170.99,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80031,
+    "order_id": 50031,
+    "customer_id": 1003,
+    "payment_date": "2026-04-09",
+    "amount": 271.61,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80032,
+    "order_id": 50032,
+    "customer_id": 1003,
+    "payment_date": "2026-05-10",
+    "amount": 162.35,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80041,
+    "order_id": 50041,
+    "customer_id": 1004,
+    "payment_date": "2026-05-11",
+    "amount": 94.98,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80042,
+    "order_id": 50042,
+    "customer_id": 1004,
+    "payment_date": "2026-06-12",
+    "amount": 55.14,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80043,
+    "order_id": 50043,
+    "customer_id": 1004,
+    "payment_date": "2026-07-13",
+    "amount": 300.44,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80051,
+    "order_id": 50051,
+    "customer_id": 1005,
+    "payment_date": "2026-06-13",
+    "amount": 262.16,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80052,
+    "order_id": 50052,
+    "customer_id": 1005,
+    "payment_date": "2026-07-14",
+    "amount": 50.61,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80053,
+    "order_id": 50053,
+    "customer_id": 1005,
+    "payment_date": "2026-08-15",
+    "amount": 226.02,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80054,
+    "order_id": 50054,
+    "customer_id": 1005,
+    "payment_date": "2026-09-16",
+    "amount": 87.49,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80061,
+    "order_id": 50061,
+    "customer_id": 1006,
+    "payment_date": "2026-07-15",
+    "amount": 239.91,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80062,
+    "order_id": 50062,
+    "customer_id": 1006,
+    "payment_date": "2026-08-16",
+    "amount": 302.98,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80071,
+    "order_id": 50071,
+    "customer_id": 1007,
+    "payment_date": "2026-08-17",
+    "amount": 115.34,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80072,
+    "order_id": 50072,
+    "customer_id": 1007,
+    "payment_date": "2026-09-18",
+    "amount": 145.31,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80073,
+    "order_id": 50073,
+    "customer_id": 1007,
+    "payment_date": "2026-10-19",
+    "amount": 111.77,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80081,
+    "order_id": 50081,
+    "customer_id": 1008,
+    "payment_date": "2026-09-19",
+    "amount": 231.37,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80082,
+    "order_id": 50082,
+    "customer_id": 1008,
+    "payment_date": "2026-10-20",
+    "amount": 175.23,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80083,
+    "order_id": 50083,
+    "customer_id": 1008,
+    "payment_date": "2026-11-21",
+    "amount": 248.65,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80084,
+    "order_id": 50084,
+    "customer_id": 1008,
+    "payment_date": "2026-12-22",
+    "amount": 130.39,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80091,
+    "order_id": 50091,
+    "customer_id": 1009,
+    "payment_date": "2026-10-21",
+    "amount": 292.09,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80092,
+    "order_id": 50092,
+    "customer_id": 1009,
+    "payment_date": "2026-11-22",
+    "amount": 112.02,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80101,
+    "order_id": 50101,
+    "customer_id": 1010,
+    "payment_date": "2026-11-23",
+    "amount": 309.82,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80102,
+    "order_id": 50102,
+    "customer_id": 1010,
+    "payment_date": "2026-12-24",
+    "amount": 238.02,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80103,
+    "order_id": 50103,
+    "customer_id": 1010,
+    "payment_date": "2026-01-25",
+    "amount": 174.13,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80111,
+    "order_id": 50111,
+    "customer_id": 1011,
+    "payment_date": "2026-12-25",
+    "amount": 105.15,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80112,
+    "order_id": 50112,
+    "customer_id": 1011,
+    "payment_date": "2026-01-26",
+    "amount": 214.99,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80113,
+    "order_id": 50113,
+    "customer_id": 1011,
+    "payment_date": "2026-02-27",
+    "amount": 96.28,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80114,
+    "order_id": 50114,
+    "customer_id": 1011,
+    "payment_date": "2026-03-01",
+    "amount": 185.39,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80121,
+    "order_id": 50121,
+    "customer_id": 1012,
+    "payment_date": "2026-01-27",
+    "amount": 74.67,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80122,
+    "order_id": 50122,
+    "customer_id": 1012,
+    "payment_date": "2026-02-01",
+    "amount": 162.2,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80131,
+    "order_id": 50131,
+    "customer_id": 1013,
+    "payment_date": "2026-02-02",
+    "amount": 149.03,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80132,
+    "order_id": 50132,
+    "customer_id": 1013,
+    "payment_date": "2026-03-03",
+    "amount": 106.71,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80133,
+    "order_id": 50133,
+    "customer_id": 1013,
+    "payment_date": "2026-04-04",
+    "amount": 259.23,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80141,
+    "order_id": 50141,
+    "customer_id": 1014,
+    "payment_date": "2026-03-04",
+    "amount": 135.56,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80142,
+    "order_id": 50142,
+    "customer_id": 1014,
+    "payment_date": "2026-04-05",
+    "amount": 76.4,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80143,
+    "order_id": 50143,
+    "customer_id": 1014,
+    "payment_date": "2026-05-06",
+    "amount": 309.65,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80144,
+    "order_id": 50144,
+    "customer_id": 1014,
+    "payment_date": "2026-06-07",
+    "amount": 272.64,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80151,
+    "order_id": 50151,
+    "customer_id": 1015,
+    "payment_date": "2026-04-06",
+    "amount": 121.99,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80152,
+    "order_id": 50152,
+    "customer_id": 1015,
+    "payment_date": "2026-05-07",
+    "amount": 146.52,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80161,
+    "order_id": 50161,
+    "customer_id": 1016,
+    "payment_date": "2026-05-08",
+    "amount": 334.89,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80162,
+    "order_id": 50162,
+    "customer_id": 1016,
+    "payment_date": "2026-06-09",
+    "amount": 130.35,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80163,
+    "order_id": 50163,
+    "customer_id": 1016,
+    "payment_date": "2026-07-10",
+    "amount": 326.96,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80171,
+    "order_id": 50171,
+    "customer_id": 1017,
+    "payment_date": "2026-06-10",
+    "amount": 43.83,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80172,
+    "order_id": 50172,
+    "customer_id": 1017,
+    "payment_date": "2026-07-11",
+    "amount": 262.87,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80173,
+    "order_id": 50173,
+    "customer_id": 1017,
+    "payment_date": "2026-08-12",
+    "amount": 273.9,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80174,
+    "order_id": 50174,
+    "customer_id": 1017,
+    "payment_date": "2026-09-13",
+    "amount": 179.47,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80181,
+    "order_id": 50181,
+    "customer_id": 1018,
+    "payment_date": "2026-07-12",
+    "amount": 196.49,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80182,
+    "order_id": 50182,
+    "customer_id": 1018,
+    "payment_date": "2026-08-13",
+    "amount": 326.9,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80191,
+    "order_id": 50191,
+    "customer_id": 1019,
+    "payment_date": "2026-08-14",
+    "amount": 126.31,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80192,
+    "order_id": 50192,
+    "customer_id": 1019,
+    "payment_date": "2026-09-15",
+    "amount": 317.37,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80193,
+    "order_id": 50193,
+    "customer_id": 1019,
+    "payment_date": "2026-10-16",
+    "amount": 105.57,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80201,
+    "order_id": 50201,
+    "customer_id": 1020,
+    "payment_date": "2026-09-16",
+    "amount": 31.84,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80202,
+    "order_id": 50202,
+    "customer_id": 1020,
+    "payment_date": "2026-10-17",
+    "amount": 96.57,
+    "currency": "CAD",
+    "payment_method": "Mastercard",
+    "payment_status": "paid"
+  },
+  {
+    "payment_id": 80203,
+    "order_id": 50203,
+    "customer_id": 1020,
+    "payment_date": "2026-11-18",
+    "amount": 230.11,
+    "currency": "CAD",
+    "payment_method": "PayPal",
+    "payment_status": "refunded"
+  },
+  {
+    "payment_id": 80204,
+    "order_id": 50204,
+    "customer_id": 1020,
+    "payment_date": "2026-12-19",
+    "amount": 319.26,
+    "currency": "CAD",
+    "payment_method": "Visa",
+    "payment_status": "paid"
+  }
+]
