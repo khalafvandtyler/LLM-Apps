@@ -1,0 +1,92 @@
+[
+  {
+    "order_id": "O1001",
+    "customer_id": "C001",
+    "product": "Laptop",
+    "category": "Electronics",
+    "amount": 1500,
+    "status": "Delivered",
+    "order_date": "2026-01-10"
+  },
+  {
+    "order_id": "O1002",
+    "customer_id": "C001",
+    "product": "Wireless Mouse",
+    "category": "Accessories",
+    "amount": 50,
+    "status": "Delivered",
+    "order_date": "2026-02-15"
+  },
+  {
+    "order_id": "O1003",
+    "customer_id": "C001",
+    "product": "Monitor",
+    "category": "Electronics",
+    "amount": 400,
+    "status": "Processing",
+    "order_date": "2026-03-20"
+  },
+  {
+    "order_id": "O1004",
+    "customer_id": "C002",
+    "product": "Keyboard",
+    "category": "Accessories",
+    "amount": 100,
+    "status": "Delivered",
+    "order_date": "2026-02-10"
+  },
+  {
+    "order_id": "O1005",
+    "customer_id": "C003",
+    "product": "Desktop Computer",
+    "category": "Electronics",
+    "amount": 2200,
+    "status": "Delivered",
+    "order_date": "2026-01-18"
+  },
+  {
+    "order_id": "O1006",
+    "customer_id": "C003",
+    "product": "Gaming Keyboard",
+    "category": "Accessories",
+    "amount": 150,
+    "status": "Delivered",
+    "order_date": "2026-02-20"
+  },
+  {
+    "order_id": "O1007",
+    "customer_id": "C004",
+    "product": "Smartphone",
+    "category": "Electronics",
+    "amount": 900,
+    "status": "Delivered",
+    "order_date": "2026-03-01"
+  },
+  {
+    "order_id": "O1008",
+    "customer_id": "C004",
+    "product": "Headphones",
+    "category": "Accessories",
+    "amount": 180,
+    "status": "Delivered",
+    "order_date": "2026-03-12"
+  },
+  {
+    "order_id": "O1009",
+    "customer_id": "C005",
+    "product": "Tablet",
+    "category": "Electronics",
+    "amount": 650,
+    "status": "Processing",
+    "order_date": "2026-03-15"
+  },
+  {
+    "order_id": "O1010",
+    "customer_id": "C005",
+    "product": "Tablet Case",
+    "category": "Accessories",
+    "amount": 40,
+    "status": "Delivered",
+    "order_date": "2026-03-17"
+  }
+]

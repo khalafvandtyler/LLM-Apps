@@ -1,0 +1,52 @@
+[
+  {
+    "customer_id": "C001",
+    "first_name": "John",
+    "last_name": "Smith",
+    "email": "john@example.com",
+    "city": "Vancouver",
+    "country": "Canada",
+    "membership": "Gold",
+    "joined_date": "2024-01-15"
+  },
+  {
+    "customer_id": "C002",
+    "first_name": "Sarah",
+    "last_name": "Johnson",
+    "email": "sarah@example.com",
+    "city": "Toronto",
+    "country": "Canada",
+    "membership": "Silver",
+    "joined_date": "2024-05-20"
+  },
+  {
+    "customer_id": "C003",
+    "first_name": "Michael",
+    "last_name": "Brown",
+    "email": "michael@example.com",
+    "city": "Calgary",
+    "country": "Canada",
+    "membership": "Platinum",
+    "joined_date": "2023-11-10"
+  },
+  {
+    "customer_id": "C004",
+    "first_name": "Emily",
+    "last_name": "Davis",
+    "email": "emily@example.com",
+    "city": "Montreal",
+    "country": "Canada",
+    "membership": "Gold",
+    "joined_date": "2024-03-12"
+  },
+  {
+    "customer_id": "C005",
+    "first_name": "David",
+    "last_name": "Wilson",
+    "email": "david@example.com",
+    "city": "Ottawa",
+    "country": "Canada",
+    "membership": "Silver",
+    "joined_date": "2024-08-05"
+  }
+]
